@@ -1,0 +1,15 @@
+{
+  "name": "krishi-vaani-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "reset": "node -e \"import('./src/db.js').then(m => m.resetDb())\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
