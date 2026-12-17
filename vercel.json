@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://krishi-vaani-api.onrender.com/api/:path*"
+      "destination": "https://krishi-vaani-0i17.onrender.com/api/:path*"
     }
   ]
 }
