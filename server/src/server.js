@@ -42,7 +42,7 @@ app.use('/api', api);
 // (only needed if you co-deploy; Vercel handles this separately)
 const distDir = path.join(__dirname, '../../dist');
 app.use(express.static(distDir));
-app.get('*', (_req, res) => {
+app.get('*splat', (_req, res) => {
   const index = path.join(distDir, 'index.html');
   res.sendFile(index, (err) => {
     if (err) res.json({ name: 'Krishi-Vaani API', docs: 'GET /api/health' });
